@@ -25,7 +25,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/rqF23dCBaD0s8bYQk">
+  <a href="https://share.google/gmNyTlyYHbmrs5TOv">
     <img src="https://img.shields.io/badge/START_LEARNING-2ECC71?style=for_the_badge&logo=github&labelColor=1A1A1A&color=2ECC71" alt="Start Learning" />
   </a>
 </div>
@@ -199,14 +199,14 @@ The "Practice Hub" is automatically unlocked during Step 2 of the installation p
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/rqF23dCBaD0s8bYQk">
+  <a href="https://share.google/gmNyTlyYHbmrs5TOv">
     <img src="https://img.shields.io/badge/DOWNLOAD_NOW-2ECC71?style=for_the_badge&logo=github&labelColor=1A1A1A&color=2ECC71" alt="Download Now" />
   </a>
 </div>
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/rqF23dCBaD0s8bYQk">
+  <a href="https://share.google/gmNyTlyYHbmrs5TOv">
     <img src="https://img.shields.io/badge/GET_ACCESS-2ECC71?style=for_the_badge&logo=github&labelColor=1A1A1A&color=2ECC71" alt="Get Access" />
   </a>
 </div>
